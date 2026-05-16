@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Topologies of Thoughts</title>
+  <meta name="description" content="Interactive 3D semantic idea network — navigate your knowledge with hand gestures" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ── WEBCAM BACKGROUND ────────────────────────────────── -->
+  <video id="webcam" autoplay muted playsinline></video>
+
+  <!-- ── THREE.JS CANVAS ──────────────────────────────────── -->
+  <canvas id="three-canvas"></canvas>
+
+  <!-- ── CSS2D LABEL LAYER ────────────────────────────────── -->
+  <div id="label-layer"></div>
+
+  <!-- ── HUD OVERLAY ──────────────────────────────────────── -->
+  <div id="hud">
+    <!-- Top-left: project title -->
+    <div id="hud-title">
+      <span class="bracket">[</span>
+      <span class="title-text">TOPOLOGIES<br/>OF THOUGHTS</span>
+      <span class="bracket">]</span>
+    </div>
+
+    <!-- Top-center: loading status -->
+    <div id="hud-status">
+      <span id="status-text">INITIALISING NEURAL GRAPH</span>
+      <span id="status-dot" class="blink">▮</span>
+    </div>
+
+    <!-- Right sidebar: topology info -->
+    <div id="hud-sidebar">
+      <div class="sidebar-header">
+        <span class="label-tag">MODE</span>
+        <span id="mode-name">CENTRALIZED</span>
+      </div>
+      <div id="mode-description"></div>
+      <div class="sidebar-footer">
+        <div class="topology-buttons">
+          <button class="topo-btn active" id="btn-1" onclick="window.switchTopology('centralized')">1</button>
+          <button class="topo-btn" id="btn-2" onclick="window.switchTopology('decentralized')">2</button>
+          <button class="topo-btn" id="btn-3" onclick="window.switchTopology('distributed')">3</button>
+        </div>
+        <div class="key-hint">PRESS 1 · 2 · 3 TO SWITCH</div>
+      </div>
+    </div>
+
+    <!-- Bottom-left: gesture status -->
+    <div id="hud-gesture">
+      <div id="gesture-icon">✋</div>
+      <div id="gesture-text">WEBCAM OFF</div>
+    </div>
+
+    <!-- Bottom-right: node info panel (shown on hover) -->
+    <div id="node-panel" class="hidden">
+      <div class="np-cluster" id="np-cluster"></div>
+      <div class="np-text" id="np-text"></div>
+    </div>
+
+    <!-- Decorative corners -->
+    <div class="corner corner-tl"></div>
+    <div class="corner corner-tr"></div>
+    <div class="corner corner-bl"></div>
+    <div class="corner corner-br"></div>
+  </div>
+
+  <!-- ── MEDIAPIPE CANVAS (hand drawing) ───────────────────── -->
+  <canvas id="mp-canvas"></canvas>
+
+  <!-- ── LOADING SCREEN ────────────────────────────────────── -->
+  <div id="loading-screen">
+    <div class="loader-content">
+      <div class="loader-bracket">[</div>
+      <div class="loader-inner">
+        <div class="loader-title">TOPOLOGIES<br/>OF THOUGHTS</div>
+        <div class="loader-bar-wrap"><div class="loader-bar" id="loader-bar"></div></div>
+        <div class="loader-status" id="loader-status">Loading graph data...</div>
+      </div>
+      <div class="loader-bracket">]</div>
+    </div>
+  </div>
+
+  <!-- ── SCRIPTS ───────────────────────────────────────────── -->
+  <!-- Three.js r158 via CDN -->
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.158.0/examples/jsm/"
+    }
+  }
+  </script>
+
+  <!-- MediaPipe Hands -->
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1646424915/hands.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils@0.3.1640029074/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils@0.3.1620248257/drawing_utils.js" crossorigin="anonymous"></script>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1046 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "text": "Attention mechanisms allow neural networks to dynamically weigh the relevance of each input token when generating output",
+      "cluster": 4,
+      "cluster_label": "Cluster 4",
+      "is_center": true,
+      "positions": {
+        "centralized": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "decentralized": [
+          -3.3925,
+          0.7542,
+          -0.925
+        ],
+        "distributed": [
+          -2.5411,
+          -1.289,
+          0.2037
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "text": "Transformers replaced recurrent architectures by processing all tokens in parallel using self-attention",
+      "cluster": 4,
+      "cluster_label": "Cluster 4",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -0.5604,
+          -0.5133,
+          1.85
+        ],
+        "decentralized": [
+          -5.3,
+          -0.1949,
+          -1.375
+        ],
+        "distributed": [
+          -1.3505,
+          -0.2537,
+          0.8498
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "text": "Emergent behavior arises when complex AI systems exhibit capabilities not explicitly programmed or anticipated",
+      "cluster": 1,
+      "cluster_label": "Cluster 1",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          0.1099,
+          1.2524,
+          2.2723
+        ],
+        "decentralized": [
+          -2.2658,
+          -2.925,
+          4.0429
+        ],
+        "distributed": [
+          0.2493,
+          -3.0,
+          0.772
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "text": "Scaling laws describe how model performance improves predictably as compute, data, and parameters increase",
+      "cluster": 1,
+      "cluster_label": "Cluster 1",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          1.0367,
+          -1.3522,
+          2.4874
+        ],
+        "decentralized": [
+          -4.2821,
+          -3.9228,
+          3.5286
+        ],
+        "distributed": [
+          -0.7649,
+          1.4067,
+          -3.0
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "text": "Reinforcement learning from human feedback aligns language models with human preferences through reward modeling",
+      "cluster": 5,
+      "cluster_label": "Cluster 5",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -1.6415,
+          0.2904,
+          2.0443
+        ],
+        "decentralized": [
+          3.2034,
+          1.4834,
+          -2.5917
+        ],
+        "distributed": [
+          1.1997,
+          0.9452,
+          2.5812
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "text": "Retrieval-augmented generation grounds language model outputs in external factual knowledge bases",
+      "cluster": 5,
+      "cluster_label": "Cluster 5",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          1.5445,
+          0.9825,
+          1.9269
+        ],
+        "decentralized": [
+          1.2959,
+          0.5343,
+          -3.0417
+        ],
+        "distributed": [
+          -0.4078,
+          0.4063,
+          3.0
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "text": "Vector embeddings map semantic meaning into high-dimensional geometric space where similarity equals proximity",
+      "cluster": 2,
+      "cluster_label": "Cluster 2",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -0.5604,
+          -2.0847,
+          1.9749
+        ],
+        "decentralized": [
+          1.6216,
+          4.9112,
+          2.1833
+        ],
+        "distributed": [
+          -1.761,
+          2.6056,
+          1.2945
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "text": "Knowledge distillation compresses large teacher models into smaller student models with minimal performance loss",
+      "cluster": 3,
+      "cluster_label": "Cluster 3",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -1.1755,
+          2.2634,
+          2.042
+        ],
+        "decentralized": [
+          3.7842,
+          -3.9125,
+          0.7867
+        ],
+        "distributed": [
+          2.4013,
+          1.7055,
+          -2.103
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "text": "Mixture of experts routes different inputs to specialized sub-networks to increase capacity without proportional compute cost",
+      "cluster": 0,
+      "cluster_label": "Cluster 0",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          2.1857,
+          -0.7982,
+          1.6354
+        ],
+        "decentralized": [
+          4.1055,
+          0.0,
+          5.3667
+        ],
+        "distributed": [
+          -1.7249,
+          2.7955,
+          -1.2943
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "text": "Chain-of-thought prompting enables language models to solve complex problems by reasoning step by step",
+      "cluster": 5,
+      "cluster_label": "Cluster 5",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -2.0586,
+          -0.8498,
+          1.3738
+        ],
+        "decentralized": [
+          2.4779,
+          3.1457,
+          -3.4917
+        ],
+        "distributed": [
+          2.2909,
+          -0.3368,
+          2.398
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "text": "In-context learning allows models to adapt to new tasks using only examples provided in the prompt",
+      "cluster": 5,
+      "cluster_label": "Cluster 5",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          0.9541,
+          2.0388,
+          1.2151
+        ],
+        "decentralized": [
+          3.4186,
+          0.0662,
+          -3.9417
+        ],
+        "distributed": [
+          2.8391,
+          1.6486,
+          0.6954
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "text": "Fine-tuning adapts pretrained models to specific domains by continuing training on targeted datasets",
+      "cluster": 3,
+      "cluster_label": "Cluster 3",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          0.7547,
+          -2.406,
+          1.1839
+        ],
+        "decentralized": [
+          2.0518,
+          -4.7808,
+          0.4267
+        ],
+        "distributed": [
+          1.1736,
+          2.7079,
+          -1.2185
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "text": "Neural scaling reveals that larger models trained on more data consistently outperform smaller well-tuned models",
+      "cluster": 3,
+      "cluster_label": "Cluster 3",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -2.0899,
+          1.2111,
+          0.9771
+        ],
+        "decentralized": [
+          3.1359,
+          -2.3596,
+          0.0667
+        ],
+        "distributed": [
+          0.6326,
+          1.8731,
+          -2.6123
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "text": "Diffusion models generate images by progressively denoising random Gaussian noise toward coherent structure",
+      "cluster": 3,
+      "cluster_label": "Cluster 3",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          3.4472,
+          0.7578,
+          1.2129
+        ],
+        "decentralized": [
+          4.0444,
+          -5.2752,
+          -0.2933
+        ],
+        "distributed": [
+          -1.3999,
+          -0.8098,
+          -1.5222
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "text": "Contrastive learning trains representations by pulling similar examples together and pushing dissimilar ones apart",
+      "cluster": 0,
+      "cluster_label": "Cluster 0",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -1.5858,
+          -2.2556,
+          0.7887
+        ],
+        "decentralized": [
+          1.4366,
+          -1.2159,
+          4.1667
+        ],
+        "distributed": [
+          -0.7719,
+          2.6839,
+          -0.0816
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "text": "Generalization refers to a model's ability to perform well on data it has never seen during training",
+      "cluster": 3,
+      "cluster_label": "Cluster 3",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -0.3758,
+          2.8997,
+          0.6752
+        ],
+        "decentralized": [
+          1.236,
+          -3.6005,
+          -0.6533
+        ],
+        "distributed": [
+          1.1869,
+          0.277,
+          -2.9159
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "text": "Hallucination occurs when a language model generates plausible-sounding but factually incorrect information",
+      "cluster": 5,
+      "cluster_label": "Cluster 5",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          2.3147,
+          -1.9508,
+          0.5381
+        ],
+        "decentralized": [
+          0.5734,
+          1.7945,
+          -4.3917
+        ],
+        "distributed": [
+          0.4945,
+          -0.9042,
+          2.9999
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "text": "Latent space is the compressed internal representation where a model encodes abstract features of the input",
+      "cluster": 2,
+      "cluster_label": "Cluster 2",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -2.7638,
+          -0.1143,
+          0.3485
+        ],
+        "decentralized": [
+          -0.8541,
+          3.7339,
+          1.2833
+        ],
+        "distributed": [
+          -2.6178,
+          1.4978,
+          0.4528
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "text": "Tokenization splits raw text into subword units that balance vocabulary size with linguistic coverage",
+      "cluster": 4,
+      "cluster_label": "Cluster 4",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          1.7228,
+          1.7144,
+          0.1828
+        ],
+        "decentralized": [
+          -4.1181,
+          2.4165,
+          -1.825
+        ],
+        "distributed": [
+          -2.0488,
+          0.9164,
+          2.0251
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "text": "Positional encoding injects information about token order into transformer architectures that otherwise lack sequence awareness",
+      "cluster": 4,
+      "cluster_label": "Cluster 4",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -0.1128,
+          -2.4402,
+          0.0611
+        ],
+        "decentralized": [
+          -3.1773,
+          -0.663,
+          -2.275
+        ],
+        "distributed": [
+          -2.9927,
+          0.189,
+          1.0148
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "text": "Zero-shot inference allows models to answer questions about tasks they were never explicitly trained on",
+      "cluster": 5,
+      "cluster_label": "Cluster 5",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -1.7277,
+          2.0704,
+          -0.0674
+        ],
+        "decentralized": [
+          3.7399,
+          2.379,
+          -4.8417
+        ],
+        "distributed": [
+          3.0,
+          0.407,
+          0.1301
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "text": "Few-shot prompting enables models to learn from a handful of examples without any gradient updates",
+      "cluster": 3,
+      "cluster_label": "Cluster 3",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          2.3573,
+          -0.3172,
+          -0.1789
+        ],
+        "decentralized": [
+          4.5108,
+          -2.9512,
+          -1.0133
+        ],
+        "distributed": [
+          2.3472,
+          1.5926,
+          -0.6877
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "text": "Constitutional AI trains models to be helpful, harmless, and honest by self-critiquing and revising responses",
+      "cluster": 1,
+      "cluster_label": "Cluster 1",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -2.251,
+          -1.5662,
+          -0.3455
+        ],
+        "decentralized": [
+          -3.0421,
+          -1.2066,
+          3.0143
+        ],
+        "distributed": [
+          0.9924,
+          -2.2743,
+          1.3902
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "text": "Multi-modal models process and reason across text, images, audio, and video within a unified architecture",
+      "cluster": 5,
+      "cluster_label": "Cluster 5",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          0.6367,
+          2.8302,
+          -0.5156
+        ],
+        "decentralized": [
+          1.9672,
+          0.1265,
+          -5.2917
+        ],
+        "distributed": [
+          1.7645,
+          1.6732,
+          1.3257
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "text": "Sparse attention reduces the quadratic cost of full self-attention by only attending to a subset of relevant positions",
+      "cluster": 4,
+      "cluster_label": "Cluster 4",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          1.2132,
+          -2.1172,
+          -0.5635
+        ],
+        "decentralized": [
+          -6.0225,
+          1.0653,
+          -2.725
+        ],
+        "distributed": [
+          1.2044,
+          0.1756,
+          -0.1325
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "text": "Reward hacking occurs when a model optimizes a proxy reward in unintended ways that violate the true objective",
+      "cluster": 1,
+      "cluster_label": "Cluster 1",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -2.9462,
+          0.9399,
+          -0.8845
+        ],
+        "decentralized": [
+          -2.0977,
+          -4.3534,
+          2.5
+        ],
+        "distributed": [
+          1.0279,
+          -2.4025,
+          -0.512
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "text": "Feature importance measures which input variables most strongly influence a model's predictions",
+      "cluster": 4,
+      "cluster_label": "Cluster 4",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          2.0675,
+          0.9552,
+          -0.7827
+        ],
+        "decentralized": [
+          -2.856,
+          1.6498,
+          -3.175
+        ],
+        "distributed": [
+          -2.7793,
+          0.4066,
+          -1.3404
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "text": "Continual learning enables models to acquire new knowledge without catastrophically forgetting previous learning",
+      "cluster": 3,
+      "cluster_label": "Cluster 3",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -0.9306,
+          -2.2236,
+          -0.9751
+        ],
+        "decentralized": [
+          2.5539,
+          -5.5707,
+          -1.3733
+        ],
+        "distributed": [
+          2.7539,
+          0.2804,
+          -1.5644
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "text": "Adversarial examples are imperceptibly perturbed inputs that cause neural networks to make confident wrong predictions",
+      "cluster": 1,
+      "cluster_label": "Cluster 1",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -0.826,
+          2.2965,
+          -1.1459
+        ],
+        "decentralized": [
+          -4.8915,
+          -2.6245,
+          1.9857
+        ],
+        "distributed": [
+          0.0741,
+          -1.9721,
+          -1.4808
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "text": "Mechanistic interpretability reverse-engineers the internal circuits and algorithms learned by neural networks",
+      "cluster": 1,
+      "cluster_label": "Cluster 1",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          1.7629,
+          -0.9265,
+          -1.075
+        ],
+        "decentralized": [
+          -1.9465,
+          -2.1321,
+          1.4714
+        ],
+        "distributed": [
+          -1.2233,
+          -2.8085,
+          -0.0094
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "text": "Activation functions introduce non-linearity that allows neural networks to approximate complex functions",
+      "cluster": 1,
+      "cluster_label": "Cluster 1",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -1.933,
+          -0.5095,
+          -1.2331
+        ],
+        "decentralized": [
+          -3.4336,
+          -3.8203,
+          0.9571
+        ],
+        "distributed": [
+          -1.7667,
+          -2.1019,
+          -0.9339
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "text": "Gradient descent iteratively adjusts model weights by descending along the slope of the loss landscape",
+      "cluster": 3,
+      "cluster_label": "Cluster 3",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          1.463,
+          2.2753,
+          -1.9011
+        ],
+        "decentralized": [
+          2.2812,
+          -2.5291,
+          -1.7333
+        ],
+        "distributed": [
+          -0.6222,
+          2.8239,
+          -2.6247
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "text": "Overfitting happens when a model memorizes training data patterns that do not generalize to new examples",
+      "cluster": 3,
+      "cluster_label": "Cluster 3",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          0.3809,
+          -2.2161,
+          -1.8003
+        ],
+        "decentralized": [
+          4.2071,
+          -4.3535,
+          -2.0933
+        ],
+        "distributed": [
+          2.1543,
+          -0.1433,
+          -2.227
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "text": "Pre-training on massive text corpora gives language models broad world knowledge before task-specific adaptation",
+      "cluster": 4,
+      "cluster_label": "Cluster 4",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -1.4846,
+          1.1498,
+          -1.7179
+        ],
+        "decentralized": [
+          -4.6287,
+          -0.6027,
+          -3.625
+        ],
+        "distributed": [
+          0.089,
+          1.7695,
+          2.1265
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "text": "Softmax converts raw logit scores into a probability distribution across all possible output tokens",
+      "cluster": 4,
+      "cluster_label": "Cluster 4",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          1.5115,
+          0.1252,
+          -1.5965
+        ],
+        "decentralized": [
+          -4.6656,
+          1.5276,
+          -4.075
+        ],
+        "distributed": [
+          -3.0,
+          -0.8924,
+          1.7991
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "text": "Cross-entropy loss quantifies the difference between predicted probability distributions and ground truth labels",
+      "cluster": 2,
+      "cluster_label": "Cluster 2",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -1.3451,
+          -1.454,
+          -2.4291
+        ],
+        "decentralized": [
+          0.5834,
+          6.6474,
+          0.3833
+        ],
+        "distributed": [
+          -1.8205,
+          -1.0512,
+          2.8955
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "text": "Batch normalization stabilizes training by normalizing layer inputs to reduce internal covariate shift",
+      "cluster": 0,
+      "cluster_label": "Cluster 0",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          0.0071,
+          1.4642,
+          -2.1375
+        ],
+        "decentralized": [
+          2.8811,
+          1.3365,
+          2.9667
+        ],
+        "distributed": [
+          -0.8888,
+          1.4497,
+          -1.5627
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "text": "Dropout randomly deactivates neurons during training to prevent co-adaptation and improve generalization",
+      "cluster": 3,
+      "cluster_label": "Cluster 3",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          0.8928,
+          -0.9842,
+          -2.4018
+        ],
+        "decentralized": [
+          2.2744,
+          -4.2119,
+          -2.4533
+        ],
+        "distributed": [
+          0.5522,
+          -0.2318,
+          -1.917
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "text": "Agent frameworks give language models access to tools, memory, and the ability to take multi-step actions",
+      "cluster": 5,
+      "cluster_label": "Cluster 5",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          -1.1427,
+          0.1059,
+          -2.7937
+        ],
+        "decentralized": [
+          1.9304,
+          2.2568,
+          -5.7417
+        ],
+        "distributed": [
+          2.292,
+          -0.6003,
+          1.5985
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "text": "Graph neural networks propagate information across edges to learn from structured relational data",
+      "cluster": 2,
+      "cluster_label": "Cluster 2",
+      "is_center": false,
+      "positions": {
+        "centralized": [
+          0.4791,
+          0.3636,
+          -2.6391
+        ],
+        "decentralized": [
+          1.1554,
+          3.9663,
+          -0.5167
+        ],
+        "distributed": [
+          -2.2369,
+          3.0,
+          -0.1609
+        ]
+      }
+    }
+  ],
+  "hubs": [
+    {
+      "id": "hub_0",
+      "text": "Cluster 0",
+      "is_hub": true,
+      "cluster": 0,
+      "position": [
+        2.7639,
+        0.0,
+        4.1667
+      ]
+    },
+    {
+      "id": "hub_1",
+      "text": "Cluster 1",
+      "is_hub": true,
+      "cluster": 1,
+      "position": [
+        -3.1929,
+        -2.925,
+        2.5
+      ]
+    },
+    {
+      "id": "hub_2",
+      "text": "Cluster 2",
+      "is_hub": true,
+      "cluster": 2,
+      "position": [
+        0.431,
+        4.9112,
+        0.8333
+      ]
+    },
+    {
+      "id": "hub_3",
+      "text": "Cluster 3",
+      "is_hub": true,
+      "cluster": 3,
+      "position": [
+        2.9996,
+        -3.9125,
+        -0.8333
+      ]
+    },
+    {
+      "id": "hub_4",
+      "text": "Cluster 4",
+      "is_hub": true,
+      "cluster": 4,
+      "position": [
+        -4.2639,
+        0.7542,
+        -2.5
+      ]
+    },
+    {
+      "id": "hub_5",
+      "text": "Cluster 5",
+      "is_hub": true,
+      "cluster": 5,
+      "position": [
+        2.332,
+        1.4834,
+        -4.1667
+      ]
+    }
+  ],
+  "meta": {
+    "count": 40,
+    "center_index": 0,
+    "center_reason": "Default semantic center",
+    "n_clusters": 6,
+    "cluster_labels": {
+      "0": "Cluster 0",
+      "1": "Cluster 1",
+      "2": "Cluster 2",
+      "3": "Cluster 3",
+      "4": "Cluster 4",
+      "5": "Cluster 5"
+    }
+  }
+}

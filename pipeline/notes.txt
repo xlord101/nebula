@@ -1,0 +1,40 @@
+Attention mechanisms allow neural networks to dynamically weigh the relevance of each input token when generating output
+Transformers replaced recurrent architectures by processing all tokens in parallel using self-attention
+Emergent behavior arises when complex AI systems exhibit capabilities not explicitly programmed or anticipated
+Scaling laws describe how model performance improves predictably as compute, data, and parameters increase
+Reinforcement learning from human feedback aligns language models with human preferences through reward modeling
+Retrieval-augmented generation grounds language model outputs in external factual knowledge bases
+Vector embeddings map semantic meaning into high-dimensional geometric space where similarity equals proximity
+Knowledge distillation compresses large teacher models into smaller student models with minimal performance loss
+Mixture of experts routes different inputs to specialized sub-networks to increase capacity without proportional compute cost
+Chain-of-thought prompting enables language models to solve complex problems by reasoning step by step
+In-context learning allows models to adapt to new tasks using only examples provided in the prompt
+Fine-tuning adapts pretrained models to specific domains by continuing training on targeted datasets
+Neural scaling reveals that larger models trained on more data consistently outperform smaller well-tuned models
+Diffusion models generate images by progressively denoising random Gaussian noise toward coherent structure
+Contrastive learning trains representations by pulling similar examples together and pushing dissimilar ones apart
+Generalization refers to a model's ability to perform well on data it has never seen during training
+Hallucination occurs when a language model generates plausible-sounding but factually incorrect information
+Latent space is the compressed internal representation where a model encodes abstract features of the input
+Tokenization splits raw text into subword units that balance vocabulary size with linguistic coverage
+Positional encoding injects information about token order into transformer architectures that otherwise lack sequence awareness
+Zero-shot inference allows models to answer questions about tasks they were never explicitly trained on
+Few-shot prompting enables models to learn from a handful of examples without any gradient updates
+Constitutional AI trains models to be helpful, harmless, and honest by self-critiquing and revising responses
+Multi-modal models process and reason across text, images, audio, and video within a unified architecture
+Sparse attention reduces the quadratic cost of full self-attention by only attending to a subset of relevant positions
+Reward hacking occurs when a model optimizes a proxy reward in unintended ways that violate the true objective
+Feature importance measures which input variables most strongly influence a model's predictions
+Continual learning enables models to acquire new knowledge without catastrophically forgetting previous learning
+Adversarial examples are imperceptibly perturbed inputs that cause neural networks to make confident wrong predictions
+Mechanistic interpretability reverse-engineers the internal circuits and algorithms learned by neural networks
+Activation functions introduce non-linearity that allows neural networks to approximate complex functions
+Gradient descent iteratively adjusts model weights by descending along the slope of the loss landscape
+Overfitting happens when a model memorizes training data patterns that do not generalize to new examples
+Pre-training on massive text corpora gives language models broad world knowledge before task-specific adaptation
+Softmax converts raw logit scores into a probability distribution across all possible output tokens
+Cross-entropy loss quantifies the difference between predicted probability distributions and ground truth labels
+Batch normalization stabilizes training by normalizing layer inputs to reduce internal covariate shift
+Dropout randomly deactivates neurons during training to prevent co-adaptation and improve generalization
+Agent frameworks give language models access to tools, memory, and the ability to take multi-step actions
+Graph neural networks propagate information across edges to learn from structured relational data
